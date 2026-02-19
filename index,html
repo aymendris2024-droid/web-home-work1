@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        h3{
+    color: RED;
+}
+b{
+    color: red;
+}
+img{
+    position: absolute;
+    top: 150PX;
+    left: 500PX;
+}
+body{
+    background-color: aqua;
+}
+    </style>
+</head>
+<body>
+    <center> 
+        <h1>welcome to my wed site</h1>
+        <h3><u>web development (lab1)</u></h3>
+    </center>
+    <br>
+    <p><b>full name:</b> aymen dris</p>
+    <p><b>Age:</b>20 years old</p>
+    <p><b>class:</b>2 <sup>nd</sup>lmd computer science</p>
+    <p><b> university:</b>university of EL OUED</p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5bAt3u1qyhfs1-M30TLu0EM1zmtEUomsX5g&s" >
+    
+</body>
+</html>
